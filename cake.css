@@ -98,11 +98,11 @@ a{
 }
 
 .section-div-1{
-    height: 70%;
-    width: 60%;
+    height: 60%;
+    width: 80%;
     position: relative;
-    top: 18%;
-    left: 20%;
+    top: 23%;
+    left: 10%;
     background-color: rgba(128, 255, 0, 0.277);
     border-radius: 20px;
     display: flex;
@@ -320,7 +320,7 @@ a{
 .card3-1{
     height: 90%;
     width: 20%;
-    /* background-color: rgb(48, 10, 85); */
+    background-color: rgb(48, 10, 85);
     min-width: 290px;
     
 }
