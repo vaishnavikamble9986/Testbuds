@@ -98,10 +98,10 @@ a{
 }
 
 .section-div-1{
-    height: 60%;
+    height: 70%;
     width: 80%;
     position: relative;
-    top: 23%;
+    top: 18%;
     left: 10%;
     background-color: rgba(128, 255, 0, 0.277);
     border-radius: 20px;
@@ -119,7 +119,7 @@ a{
 .swiper-div-1{
     height: 100%;
     width: 100%;
-    background-image: url(/v-1.avif);
+    background-image: url(/v-12.avif);
     background-position: center;
     background-size: cover;
     border-radius: 20px;
@@ -128,7 +128,7 @@ a{
 .swiper-div-2{
     height: 100%;
     width: 100%;
-    background-image: url(/v-12.avif);
+    background-image: url(/v-1.avif);
     background-position: center;
     background-size: cover;
     border-radius: 20px;
